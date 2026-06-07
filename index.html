@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIXpedia – гид по системам UNIX</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>UNIXpedia</h1>
+        <p>Интерактивный гид по командам, правам и процессам</p>
+    </header>
+
+    <nav>
+        <button data-page="home">Главная</button>
+        <button data-page="commands">Справочник команд</button>
+        <button data-page="chmod">Калькулятор chmod</button>
+        <button data-page="processes">Дерево процессов</button>
+        <button data-page="terminal">Симулятор терминала</button>
+    </nav>
+
+    <main id="app">
+        <div class="loader">Загрузка...</div>
+    </main>
+
+    <footer>
+        <p>Проект по UNIX-системам</p>
+    </footer>
+
+    <script src="js/chmod.js"></script>
+    <script src="js/commands.js"></script>
+    <script src="js/processes.js"></script>
+    <script src="js/terminal.js"></script>
+    <script src="js/router.js"></script>
+</body>
+</html>
